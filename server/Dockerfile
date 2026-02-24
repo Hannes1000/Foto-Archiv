@@ -1,4 +1,4 @@
-FROM node:latest
+FROM node:10.16.0
 
 WORKDIR /app
 
@@ -9,4 +9,4 @@ RUN npm install
 COPY . .
 
 EXPOSE 5000
-CMD [ "node", "server.js" ]
+CMD [ "node", "index.js" ]

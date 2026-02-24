@@ -61,5 +61,9 @@
   },
   "devDependencies": {
     "http-proxy-middleware": "^1.0.3"
+  },
+  "engines": {
+    "node": "10.16.0",
+    "npm": "6.9.0"
   }
 }

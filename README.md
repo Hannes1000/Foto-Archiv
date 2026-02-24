@@ -12,3 +12,10 @@ So my grandpa needed a place to store all of his images and to remember the stor
 - upload images with a description, the author, copyright a title...
 - manage and search for images
 - view images as a slideshow and with their story displayed
+
+
+### Runtime requirements (legacy project)
+This project is pinned to **Node.js 10.16.0** and **npm 6.9.0**.
+
+- Use `nvm use` in the repository root (uses `.nvmrc`).
+- If you use Docker, both client and server images are also pinned to Node 10.16.0.
